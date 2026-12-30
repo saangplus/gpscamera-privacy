@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — GPS Map Camera</title>
+  <style>
+    :root { --bg: #F0F4F9; --card: #FFFFFF; --text: #1F1F1F; --muted: #444746; --accent: #0B57D0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #131314; --card: #1E1F20; --text: #E3E3E3; --muted: #C4C7C5; --accent: #A8C7FA; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 740px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 28px; font-weight: 500; margin: 0 0 6px; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+    .nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; }
+    .nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .nav a:hover { text-decoration: underline; }
+    section { background: var(--card); border-radius: 20px; padding: 20px 22px; margin-bottom: 12px; }
+    h2 { font-size: 16.5px; font-weight: 500; color: var(--accent); margin: 0 0 8px; }
+    p, li { color: var(--text); font-size: 15px; margin: 6px 0; }
+    ul { padding-left: 20px; margin: 6px 0; }
+    a { color: var(--accent); }
+    code { font-size: 13.5px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — GPS Map Camera</h1>
+    <div class="meta">Package: <code>app.gpscamera.lite</code> &middot; Developer: <strong>Saang Plus</strong> &middot; Effective Date: December 30, 2026</div>
+    <div class="nav">
+      <a href="./">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </div>
+
+    <section>
+      <p><strong>GPS Map Camera</strong> is developed by <strong>Saang Plus</strong> as a lightweight, privacy-first camera app. Your photos, videos, and preferences stay on your device. We do not require accounts, do not run ads, do not use analytics or tracking SDKs, and do not operate servers that collect or store your personal data or camera media.</p>
+    </section>
+
+    <section>
+      <h2>1. Data Collection &amp; Tracking</h2>
+      <ul>
+        <li>No accounts or sign-ins.</li>
+        <li>No advertising ID (<code>AD_ID</code>), no ads, no third-party analytics, no crash-reporting uploads, and no behavioral tracking.</li>
+        <li>Photos and videos you capture are never uploaded by the app to Saang Plus or any cloud service.</li>
+        <li>Android Auto Backup is disabled (<code>allowBackup="false"</code>) so app preferences and local photo indexes are not automatically copied off your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Used to display the live viewfinder and capture photos and videos directly on your device.</li>
+        <li><strong>Location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>, foreground only):</strong> Optional. Used only while the app is open to attach coordinates, elevation, compass direction, place address, Plus Code, DIGIPIN, and mini-map tiles to your stamps and file metadata. No background location tracking is performed.</li>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>, optional):</strong> Requested lazily only when you switch to Video mode so recorded videos can include audio. If denied, Video mode continues to record muted.</li>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely for optional on-demand map tiles and reverse geocoding described below. Core camera capture, coordinates, Plus Code, DIGIPIN, compass, elevation, and offline radar mini-map all work offline.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for subtle shutter haptic feedback when enabled in Settings.</li>
+        <li><strong>Legacy Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 and below only):</strong> Used solely to save photos and videos you capture. On Android 10 and newer, MediaStore requires zero storage permissions.</li>
+      </ul>
+      <p>The app does <strong>not</strong> request <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>POST_NOTIFICATIONS</code>, or background location permissions.</p>
+    </section>
+
+    <section>
+      <h2>3. Optional Online Map &amp; Address Services</h2>
+      <p>When your device is online and location is enabled, the app sends only the approximate/current geographic coordinates over HTTPS directly from your device to public map services to render the mini-map and look up street addresses:</p>
+      <ul>
+        <li><strong>Satellite Mini-Map Tiles:</strong> <a href="https://www.esri.com/en-us/privacy/overview" rel="noopener">Esri World Imagery</a> (ArcGIS Online).</li>
+        <li><strong>Street Mini-Map Tiles &amp; Nearby Place Lookup:</strong> <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">OpenStreetMap Foundation</a> tile servers and Nominatim reverse geocoding.</li>
+        <li><strong>Android Device Geocoder:</strong> Used to resolve human-readable city, area, and postal code details when available.</li>
+      </ul>
+      <p>Standard HTTP request metadata (such as your IP address and requested tile coordinates) is processed by those services under their own privacy policies. No camera images, custom notes, or device identifiers are sent. You can switch the mini-map style to <strong>Compass</strong> (offline radar card) or work completely offline at any time.</p>
+    </section>
+
+    <section>
+      <h2>4. Local Storage &amp; Your Controls</h2>
+      <ul>
+        <li>Captured photos and videos are saved locally in <code>DCIM/GPSCamera/</code> on your device.</li>
+        <li>You can turn <strong>Save location inside photo</strong> off in Settings to omit embedded location metadata from newly captured files.</li>
+        <li>Sharing or opening a photo's coordinates in a maps app happens only when you tap <strong>Share</strong> or <strong>Open in Maps</strong>.</li>
+        <li>App settings, map tile cache, and the in-app gallery index are stored strictly on your device and removed when you clear app storage or uninstall the app.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Children's Privacy</h2>
+      <p>GPS Map Camera does not knowingly collect personal information from anyone, including children under 13.</p>
+    </section>
+
+    <section>
+      <h2>6. Changes to This Policy</h2>
+      <p>If future updates change how the app handles data or permissions, this policy will be updated with a new effective date.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>Questions about this privacy policy can be sent to <strong>Saang Plus</strong> at <a href="mailto:saangplus@gmail.com">saangplus@gmail.com</a> or via <a href="https://www.saangplus.com" rel="noopener">www.saangplus.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
